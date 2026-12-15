@@ -1,0 +1,3 @@
+# Ignore Office Deployment Tool offline cache directories
+cache-*/
+Office/

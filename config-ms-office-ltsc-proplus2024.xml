@@ -1,0 +1,16 @@
+<!--
+  Author      : xayanide
+  Last Update : 2026-12
+  Product     : (Subscription) Microsoft 365 Apps (O365ProPlusRetail)
+  Channel     : Current (64-bit)
+-->
+<Configuration>
+  <Add SourcePath=".\cache-ms-office-ltsc-proplus2024" OfficeClientEdition="64" Channel="Current" AllowCdnFallback="FALSE">
+    <Product ID="ProPlus2024Retail">
+      <Language ID="en-us" />
+    </Product>
+  </Add>
+  <RemoveMSI />
+  <Display Level="Full" AcceptEULA="TRUE" />
+  <Property Name="AUTOACTIVATE" Value="1" />
+</Configuration>
